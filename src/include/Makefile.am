@@ -1,0 +1,4 @@
+EXTRA_DIST = \
+		vdi.h
+
+MAINTAINERCLEANFILES = Makefile.in

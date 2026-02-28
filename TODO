@@ -1,0 +1,64 @@
+TODO
+----
+
+ 1) Finish DV variable pagemap / zone allocator support. Integrate
+    with DV mechanisms for range dirtying of pages.
+
+    TIME: 1.5 weeks approx
+    CATEGORY: checkpointing
+
+ 2) Finish simple memory registration caching scheme.
+
+    TIME: 2-3 days
+    CATEGORY: performance/scalability
+
+ 3) Port to OSX / run Shark profiler tools.
+
+    TIME: 2-3 days
+    CATEGORY: performance/(research for future directions...might
+	      readdress #2)
+
+ 4) Research/address/fix flow control issues. First scale to eight
+    nodes and continue...return when scaling up to SystemX pilot size.
+
+    TIME: 1 week
+    CATEGORY: performance/scalability
+
+ 5) SMP support. Research current methods/devise new methods.
+
+    TIME: 1 week
+    CATEGORY: scalability
+
+ 6) Implement failure recovery during checkpoints better (ie., recovery of
+    lost packets). Allows for quicker checkpoint with fewer barriers.
+
+    TIME: 1 week
+    CATEGORY: performance/checkpointing
+
+ 7) Implement tail-writes for short message buffers (concept from
+    Mellanox).
+
+    TIME: 2-3 days
+    CATEGORY: performance
+
+ 8) MPI profiling and conformance testing for correct MPI ADI
+    implementation.
+
+    TIME: 1-2 weeks
+    CATEGORY: performance/correctness
+
+ 9) Broadcast/multicast RDMA, RDMA barriers, etc.
+
+    TIME: 1.5 weeks
+    CATEGORY: performance
+
+ 10) Further optimization research, MPI (re)design, MPI stacks.
+
+    TIME: unknown
+    CATEGORY: performance/support
+
+ 11) Additional fabric support.
+
+    TIME: unknown
+    CATEGORY: support
+
